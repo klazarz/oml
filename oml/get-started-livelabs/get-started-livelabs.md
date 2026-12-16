@@ -1,4 +1,4 @@
-# Get started with Free Tier Setup
+# Set up Your Workshop Environment
 
 ## Introduction
 This lab walks you through the steps to set up your free tier environment that includes provisioning an Oracle Autonomous AI Database, and signing into Oracle Machine Learning user interface.
@@ -35,4 +35,4 @@ You may now **proceed to the next lab.**
 ## Acknowledgements
 * **Author** : Moitreyee Hazarika, Consulting User Assistance Developer, Database User Assistance Development
 * **Contributors**: Mark Hornick, Senior Director, Data Science and Machine Learning; Marcos Arancibia Coddou, Product Manager, Oracle Data Science; Sherry LaMonica, Consulting Member of Tech Staff, Machine Learning
-* **Last Updated By/Date**: Moitreyee Hazarika, October 2025
+* **Last Updated By/Date**: Moitreyee Hazarika, June 2026

@@ -1,0 +1,66 @@
+{
+    "workshoptitle": "Get Started with Oracle Data Science Agent",
+    "help": "livelabs-help-db_us@oracle.com",
+    "include": {
+        "oml-sign-into-oml.md":"/common/building-blocks/tasks/oml/sign-into-oml.md",
+        "oml-create-oml-user.md":"/common/building-blocks/tasks/oml/create-oml-user.md",
+        "oml-oml-notebooks-ea.md":"/common/building-blocks/blocks/oml/oml-notebooks-ea/oml-notebooks-ea.md",
+        "oml-nb-visualizations.md":"/common/building-blocks/blocks/oml/oml-nb-visualizations/oml-nb-visualizations.md",
+        "oml-create-oci-compartment.md": "/common/building-blocks/tasks/oml/create-oci-compartment.md",
+        "oml-create-policy.md": "/common/building-blocks/tasks/oml/create-policy.md",
+        "oml-dsa-access.md": "/common/building-blocks/tasks/oml/dsa-access.md",
+        "oml-dsa-recommended-models.md": "/common/building-blocks/tasks/oml/dsa-recommended-models.md",
+        "oml-dsa-create-conversation.md": "/common/building-blocks/tasks/oml/dsa-create-conversation.md",
+        "oml-dsa-add-objects.md": "/common/building-blocks/tasks/oml/dsa-add-objects.md",
+        "oml-dsa-manage-profile-settings.md": "/common/building-blocks/tasks/oml/dsa-manage-profile-settings.md",
+        "oml-dsa-start-chat.md": "/common/building-blocks/tasks/oml/dsa-start-chat.md",
+        "oml-prov-an-adb.md":"/common/building-blocks/tasks/oml/prov-an-adb.md"
+    },
+    "tutorials": [
+        {
+            "title": "Introduction",
+            "description": "Introduction to Oracle Data Science Agent.",
+            "filename": "../../introduction/introduction.md"
+        },
+        {
+            "title": "Get Started",
+            "description": "This is the prerequisites for customers using Free Trial and Paid tenancies, and Always Free accounts (if applicable). The title of the lab and the Contents Menu title (the title above) match for Prerequisite lab. This lab is always first.",
+            "filename": "https://livelabs.oracle.com/cdn/common/labs/cloud-login/pre-register-free-tier-account.md"
+        },
+		{
+            "title": "Lab 1: Set up Your Workshop Environment",
+            "description": "This is the prerequisites for customers using Free Trial and Paid tenancies, and Always Free accounts (if applicable). The title of the lab and the Contents Menu title (the title above) match for Prerequisite lab. This lab is always first.",
+            "filename": "../../get-started-livelabs/get-started-livelabs.md"
+        },
+        {
+            "title": "Lab 2: Introduction to Oracle Data Science Agent",
+            "type": "freetier",
+            "filename": "../../intro-to-dsa/intro-to-dsa.md"
+        },
+        {
+            "title": "Lab 3: Configure Data Science Agent with OCI Generative AI",
+            "type": "freetier",
+            "filename": "../../define-ai-profile/define-ai-profile.md"
+        },
+        {
+            "title": "Lab 4: Create a Data Science Conversation",
+            "type": "freetier",
+            "filename": "../../create-conversation/create-conversation.md"
+        },
+        {
+            "title": "Lab 5: Configure your Data Science Agent Conversation",
+            "type": "freetier",
+            "filename": "../../add-objects-to-conversation/add-objects-to-conversation.md"
+        },
+        {
+            "title": "Lab 6: Issue prompts to perform Data Science and Machine Learning tasks",
+            "type": "freetier",
+            "filename": "../../issue-prompts-to-perform-tasks/issue-prompts-to-perform-tasks.md"
+        },
+        {
+            "title": "Need Help?",
+            "description": "Solutions to Common Problems and Directions for Receiving Live Help",
+            "filename":"https://livelabs.oracle.com/cdn/common/labs/need-help/need-help-freetier.md"
+        }
+    ]
+}
